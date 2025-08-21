@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #edf2f4;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculatorBody{
+    width: 18rem;
+    box-shadow: 2px 2px 3px rgb(16, 184, 86), -2px -2px 3px rgb(209, 209, 18);
+    border-radius: 3px;
+    padding-bottom: .6rem;
+}
+
+.display{
+    height: 3rem;
+    width: 100%;
+    background-color: gray;
+    padding: 0.5rem;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+}
+
+.ACdelete{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .6rem 1rem;
+}
+
+#clear, #delete{
+    background-color: rgb(140, 132, 141);
+    height: 40px;
+    width: 60px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.keypad{
+    display: flex;
+    padding: 0rem 1rem;
+    margin-top: .8rem;
+    margin-bottom: 1rem;
+}
+
+.numbersPad{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.operators{
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.numbersPad p, .operators p{
+    width: 60px;
+    height: 40px;
+    background-color: salmon;
+    border-radius: 2px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+}
